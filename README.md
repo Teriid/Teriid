@@ -108,9 +108,9 @@ mindset:    "Always learning something new 🚀"
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Danccer/Danccer/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Danccer/Danccer/output/github-contribution-grid-snake.svg" />
-  <img alt="Snake animation" src="https://raw.githubusercontent.com/Danccer/Danccer/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="./output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./output/github-snake.svg" />
+  <img alt="Snake animation" src="./output/github-snake-dark.svg" width="100%" />
 </picture>
 
 </div>
@@ -121,7 +121,7 @@ mindset:    "Always learning something new 🚀"
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Danccer&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10&margin-h=10" />
+<img src="./images/trophy.svg" alt="GitHub Trophies" />
 
 </div>
 
