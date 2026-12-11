@@ -52,7 +52,6 @@ mindset:    "Always learning something new 🚀"
 ### 📚 Сейчас изучаю
 - 🔧 Продвинутые паттерны на Go
 - ☁️ Cloud-native & Network Automation
-- 🐳 Docker / Kubernetes
 - 📡 Network Protocols (BGP, OSPF, MPLS)
 
 </td>
