@@ -10,12 +10,10 @@
 
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/Danccer_op11)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:daniel_egozaryan@mail.ru)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Danccer)
 
 <br/>
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Danccer&style=for-the-badge&color=6AD3F7&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/Danccer?style=for-the-badge&color=blueviolet&labelColor=black)
 
 </div>
 
@@ -71,7 +69,6 @@ mindset:    "Always learning something new 🚀"
 
 ### Инструменты
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
@@ -88,16 +85,15 @@ mindset:    "Always learning something new 🚀"
 
 <div align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Danccer&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=6AD3F7&icon_color=6AD3F7&text_color=C9D1D9" />
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Danccer&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6AD3F7&text_color=C9D1D9" />
+<!-- Карточки генерируются действием vn7n24fzkq/github-profile-summary-cards -->
+<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" />
+<img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" />
+<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" />
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Danccer&theme=tokyonight&hide_border=true&background=0D1117&stroke=6AD3F7&ring=6AD3F7&fire=FF6E96&currStreakLabel=6AD3F7" />
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Danccer&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=6AD3F7&line=6AD3F7&point=FFFFFF" width="100%"/>
+<!-- Карточка серии генерируется действием DenverCoder1/github-readme-streak-stats -->
+<img src="./assets/streak.svg" width="100%" />
 
 </div>
 
@@ -107,6 +103,7 @@ mindset:    "Always learning something new 🚀"
 
 <div align="center">
 
+<!-- Змейка генерируется действием Platane/snk -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./output/github-snake.svg" />
@@ -121,7 +118,8 @@ mindset:    "Always learning something new 🚀"
 
 <div align="center">
 
-<img src="./images/trophy.svg" alt="GitHub Trophies" />
+<!-- Трофеи генерируются действием soulteary/github-profile-trophy-action -->
+<img src="./assets/trophy.svg" alt="GitHub Trophies" width="100%" />
 
 </div>
 
