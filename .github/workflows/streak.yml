@@ -1,0 +1,23 @@
+name: Generate Streak Stats
+
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate Streak SVG
+        uses: DenverCoder1/github-readme-streak-stats@main
+        with:
+          options: user=Danccer&theme=tokyonight&hide_border=true&background=0D1117&stroke=6AD3F7&ring=6AD3F7&fire=FF6E96&currStreakLabel=6AD3F7
+          path: assets/streak.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
