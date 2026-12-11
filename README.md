@@ -81,50 +81,6 @@ mindset:    "Always learning something new 🚀"
 
 ---
 
-## 📊 GitHub Статистика
-
-<div align="center">
-
-<!-- Карточки генерируются действием vn7n24fzkq/github-profile-summary-cards -->
-<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="100%" />
-<img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" />
-<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" />
-
-<br/>
-
-<!-- Карточка серии генерируется действием DenverCoder1/github-readme-streak-stats -->
-<img src="./assets/streak.svg" width="100%" />
-
-</div>
-
----
-
-## 🐍 Snake Animation
-
-<div align="center">
-
-<!-- Змейка генерируется действием Platane/snk -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./output/github-snake.svg" />
-  <img alt="Snake animation" src="./output/github-snake-dark.svg" width="100%" />
-</picture>
-
-</div>
-
----
-
-## 🏆 Достижения
-
-<div align="center">
-
-<!-- Трофеи генерируются действием soulteary/github-profile-trophy-action -->
-<img src="./assets/trophy.svg" alt="GitHub Trophies" width="100%" />
-
-</div>
-
----
-
 <div align="center">
 
 ### 💬 Цитата дня
