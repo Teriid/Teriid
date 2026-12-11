@@ -39,9 +39,11 @@ mindset:    "Always learning something new 🚀"
 <td width="50%" valign="top">
 
 ### 🎯 Чем занимаюсь
-- 🛠️ Разработка веб-приложений
-- 🌐 Проектирование и развитие сетей
-- 🐹 Пишу на **Go** и **Python**
+- 🌐 Разработка веб-приложений и высоконагруженных сетевых сервисов
+- 🛡️ **Обход антибот/антифрод систем:** Реверс-инжиниринг защит (Akamai, DataDome, Kasada, Yandex SmartCaptcha)
+- 🕵️ **Исследование JS Fingerprinting:** Анализ цифровых отпечатков (Canvas, WebGL, TLS/JA3, HTTP/2)
+- 🥷 **Stealth-автоматизация:** Создание парсеров и ботов, невидимых для систем аналитики
+- 🐹 Пишу на **Go** и **Python** (высокопроизводительные сетевые утилиты)
 - 🌟 Вношу вклад в **Open Source**
 
 </td>
@@ -88,7 +90,7 @@ mindset:    "Always learning something new 🚀"
 ![Cisco](https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 
-### Специфичные библиотеки
+### Специфичные библиотеки/Технологии
 ![mitmproxy](https://img.shields.io/badge/mitmproxy-000000?style=for-the-badge&logo=mitmproxy&logoColor=white)
 ![AzureTLS](https://img.shields.io/badge/AzureTLS-0078D4?style=for-the-badge)
 ![uTLS](https://img.shields.io/badge/uTLS-FF6B6B?style=for-the-badge)
